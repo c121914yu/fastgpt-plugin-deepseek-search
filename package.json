@@ -1,6 +1,6 @@
 {
   "name": "fastgpt-plugin-deepseek-search",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Search the web with the official DeepSeek Search API",
   "type": "module",
   "main": "dist/index.js",

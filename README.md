@@ -2,7 +2,11 @@
 
 使用 [DeepSeek 官方 Search API](https://api-docs.deepseek.com/zh-cn/guides/search/) 搜索网页，返回摘要、来源、评分及可选的网页正文，适用于联网问答和 RAG 工作流。
 
-独立单工具插件，ID 为 `deepSeekSearch`，版本为 `0.1.0`。由社区维护。
+独立单工具插件，ID 为 `deepSeekSearch`，版本为 `0.1.1`。由社区维护。
+
+## 字段显示
+
+输入、输出和密钥字段通过 `x-i18n` 分别提供中文与英文标题、说明，普通 `title` / `description` 使用英文兼容值。`0.1.1` 只修复显示文案，插件 ID、字段键名、默认值及请求/响应结构均不变，无需迁移工作流；保留稳定 SDK 运行时依赖。
 
 ## 配置
 
